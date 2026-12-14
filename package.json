@@ -1,0 +1,13 @@
+{
+    "version":  "0.1.0",
+    "name":  "viva-hospitality-calendar-pricing",
+    "license":  "ISC",
+    "scripts":  {
+                    "test":  "node --test core.test.js"
+                },
+    "description":  "Reusable calendar and seasonal pricing utilities for hospitality software",
+    "engines":  {
+                    "node":  "\u003e=18"
+                },
+    "private":  true
+}
